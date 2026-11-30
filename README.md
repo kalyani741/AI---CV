@@ -1,4 +1,4 @@
-Here is your updated **GitHub README.md**, with the author changed from Nitu Rawat to **Kalyani Gupta**. I've also updated the GitHub and LinkedIn placeholders so you can add your own profile links.
+
 
 # 🛡️ AI-Powered Smart Surveillance and Object Detection System
 
